@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE nmaprun>
 <?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
-<!-- Nmap 7.98 scan initiated Sun Dec 20 23:03:27 2026 as: nmap -sV -&#45;version-intensity 5 -Pn -T4 -&#45;max-retries 1 -&#45;script ssl-enum-ciphers,smb2-security-mode,ftp-anon,rdp-ntlm-info,ssh2-enum-algos -&#45;script-timeout 40s -&#45;host-timeout 90s -p 80,443,8080,8443 -iL /tmp/tmp.AJj1pjXgln/nmap_part_00 -oX /tmp/tmp.AJj1pjXgln/nmap_1.xml -->
-<nmaprun scanner="nmap" args="nmap -sV -&#45;version-intensity 5 -Pn -T4 -&#45;max-retries 1 -&#45;script ssl-enum-ciphers,smb2-security-mode,ftp-anon,rdp-ntlm-info,ssh2-enum-algos -&#45;script-timeout 40s -&#45;host-timeout 90s -p 80,443,8080,8443 -iL /tmp/tmp.AJj1pjXgln/nmap_part_00 -oX /tmp/tmp.AJj1pjXgln/nmap_1.xml" start="1797807807" startstr="Sun Dec 20 23:03:27 2026" version="7.98" xmloutputversion="1.05">
+<!-- Nmap 7.98 scan initiated Sun Dec 27 23:32:11 2026 as: nmap -sV -&#45;version-intensity 5 -Pn -T4 -&#45;max-retries 1 -&#45;script ssl-enum-ciphers,smb2-security-mode,ftp-anon,rdp-ntlm-info,ssh2-enum-algos -&#45;script-timeout 40s -&#45;host-timeout 90s -p 80,443,8080,8443 -iL /tmp/tmp.EBji2XgAW7/nmap_part_00 -oX /tmp/tmp.EBji2XgAW7/nmap_1.xml -->
+<nmaprun scanner="nmap" args="nmap -sV -&#45;version-intensity 5 -Pn -T4 -&#45;max-retries 1 -&#45;script ssl-enum-ciphers,smb2-security-mode,ftp-anon,rdp-ntlm-info,ssh2-enum-algos -&#45;script-timeout 40s -&#45;host-timeout 90s -p 80,443,8080,8443 -iL /tmp/tmp.EBji2XgAW7/nmap_part_00 -oX /tmp/tmp.EBji2XgAW7/nmap_1.xml" start="1798414331" startstr="Sun Dec 27 23:32:11 2026" version="7.98" xmloutputversion="1.05">
 <scaninfo type="connect" protocol="tcp" numservices="4" services="80,443,8080,8443"/>
 <verbose level="0"/>
 <debugging level="0"/>
-<host starttime="1797807810" endtime="1797807818"><status state="up" reason="user-set" reason_ttl="0"/>
+<host starttime="1798414335" endtime="1798414343"><status state="up" reason="user-set" reason_ttl="0"/>
 <address addr="18.215.71.186" addrtype="ipv4"/>
 <hostnames>
 <hostname name="rest.vulnweb.com" type="user"/>
@@ -17,9 +17,9 @@
 <port protocol="tcp" portid="8080"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="http-proxy" method="table" conf="3"/></port>
 <port protocol="tcp" portid="8443"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="https-alt" method="table" conf="3"/></port>
 </ports>
-<times srtt="3947" rttvar="3989" to="100000"/>
+<times srtt="13621" rttvar="12967" to="100000"/>
 </host>
-<host starttime="1797807810" endtime="1797807818"><status state="up" reason="user-set" reason_ttl="0"/>
+<host starttime="1798414335" endtime="1798414343"><status state="up" reason="user-set" reason_ttl="0"/>
 <address addr="44.238.29.244" addrtype="ipv4"/>
 <hostnames>
 <hostname name="testasp.vulnweb.com" type="user"/>
@@ -30,9 +30,9 @@
 <port protocol="tcp" portid="8080"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="http-proxy" method="table" conf="3"/></port>
 <port protocol="tcp" portid="8443"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="https-alt" method="table" conf="3"/></port>
 </ports>
-<times srtt="75857" rttvar="75857" to="379285"/>
+<times srtt="77325" rttvar="77325" to="386625"/>
 </host>
-<host starttime="1797807810" endtime="1797807818"><status state="up" reason="user-set" reason_ttl="0"/>
+<host starttime="1798414335" endtime="1798414343"><status state="up" reason="user-set" reason_ttl="0"/>
 <address addr="44.238.29.244" addrtype="ipv4"/>
 <hostnames>
 <hostname name="testaspnet.vulnweb.com" type="user"/>
@@ -43,9 +43,9 @@
 <port protocol="tcp" portid="8080"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="http-proxy" method="table" conf="3"/></port>
 <port protocol="tcp" portid="8443"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="https-alt" method="table" conf="3"/></port>
 </ports>
-<times srtt="76347" rttvar="76347" to="381735"/>
+<times srtt="77231" rttvar="77231" to="386155"/>
 </host>
-<host starttime="1797807810" endtime="1797807818"><status state="up" reason="user-set" reason_ttl="0"/>
+<host starttime="1798414335" endtime="1798414343"><status state="up" reason="user-set" reason_ttl="0"/>
 <address addr="44.228.249.3" addrtype="ipv4"/>
 <hostnames>
 <hostname name="testhtml5.vulnweb.com" type="user"/>
@@ -57,7 +57,7 @@
 <port protocol="tcp" portid="8443"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="https-alt" method="table" conf="3"/></port>
 </ports>
 </host>
-<host starttime="1797807810" endtime="1797807818"><status state="up" reason="user-set" reason_ttl="0"/>
+<host starttime="1798414335" endtime="1798414343"><status state="up" reason="user-set" reason_ttl="0"/>
 <address addr="44.228.249.3" addrtype="ipv4"/>
 <hostnames>
 <hostname name="testphp.vulnweb.com" type="user"/>
@@ -69,7 +69,7 @@
 <port protocol="tcp" portid="8443"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="https-alt" method="table" conf="3"/></port>
 </ports>
 </host>
-<host starttime="1797807810" endtime="1797807818"><status state="up" reason="user-set" reason_ttl="0"/>
+<host starttime="1798414335" endtime="1798414343"><status state="up" reason="user-set" reason_ttl="0"/>
 <address addr="44.228.249.3" addrtype="ipv4"/>
 <hostnames>
 <hostname name="www.vulnweb.com" type="user"/>
@@ -81,6 +81,6 @@
 <port protocol="tcp" portid="8443"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="https-alt" method="table" conf="3"/></port>
 </ports>
 </host>
-<runstats><finished time="1797807818" timestr="Sun Dec 20 23:03:38 2026" summary="Nmap done at Sun Dec 20 23:03:38 2026; 6 IP addresses (6 hosts up) scanned in 11.42 seconds" elapsed="11.42" exit="success"/><hosts up="6" down="0" total="6"/>
+<runstats><finished time="1798414343" timestr="Sun Dec 27 23:32:23 2026" summary="Nmap done at Sun Dec 27 23:32:23 2026; 6 IP addresses (6 hosts up) scanned in 11.78 seconds" elapsed="11.78" exit="success"/><hosts up="6" down="0" total="6"/>
 </runstats>
 </nmaprun>
